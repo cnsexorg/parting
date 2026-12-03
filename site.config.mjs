@@ -9,5 +9,6 @@ export default {
   "taglineEn": "Loss and release",
   "descriptionZh": "离之门：分离、私奔、离婚、战争、迁徙与出走。",
   "descriptionEn": "The door of Parting: separation, elopement, divorce, war, migration, and leaving.",
-  "accent": "#5b7185"
+  "accent": "#5b7185",
+  "accentDark": "#8fa8bd"
 };

@@ -1,0 +1,22 @@
+{
+  "name": "离 · 山有木",
+  "short_name": "离",
+  "description": "离之门：分离、私奔、离婚、战争、迁徙与出走。",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4efe6",
+  "theme_color": "#5b7185",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
